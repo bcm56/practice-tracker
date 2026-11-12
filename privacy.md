@@ -4,7 +4,7 @@ title: Practice Tracker Privacy Policy
 
 # Practice Tracker Privacy Policy
 
-*Last updated: 16 October 2026*
+*Last updated: 11 November 2026*
 
 Practice Tracker is a practice log for musicians, available for iPhone, iPad and Mac. This
 policy explains what happens to the information you put into it.
@@ -25,14 +25,16 @@ entries, recordings and imported files) is stored:
   devices:
   - your practice log syncs through your **private CloudKit database**, which only your Apple
     Account can read;
-  - audio recordings, backing tracks and score files are kept in the **"Practice Tracker"
-    folder in your iCloud Drive**;
+  - audio recordings, backing tracks and score files are kept in the **"Music Practice
+    Tracker" folder in your iCloud Drive**;
   - your History filter (date range and keyword) is kept in your iCloud key-value storage, so
     every device shows the same view.
 
   Apple stores this data under its own privacy policy. The developer cannot access it.
-- **Video recordings stay on the device that recorded them.** They only leave it if you
-  export a media bundle and share it yourself, for example by AirDrop or to Files.
+- **Video recordings stay on the device that recorded them** unless you turn on **Sync
+  Video Through iCloud Drive** (Settings › Recordings & Scores), which puts them in the same
+  iCloud Drive folder. Otherwise they only leave it if you export a media bundle and share
+  it yourself, for example by AirDrop or to Files.
 
 ## On-device features
 
@@ -46,6 +48,9 @@ entries, recordings and imported files) is stored:
   device to read its title. Nothing is sent to the developer.
 - **Reminders.** The practice reminder is a local notification worked out on the device from
   your own log. Nothing is sent anywhere to schedule it.
+- **Pro and the free trial.** The one-time purchase and the trial are handled by the App
+  Store under Apple's terms. The app learns only whether your Apple Account has them; it
+  sees no payment details and keeps no record of its own.
 
 ## Permissions
 
@@ -60,7 +65,7 @@ change any of these at any time in your device's Settings.
 - To remove everything, delete the app from each device. Then, to remove the synced copy,
   open **Settings › [your name] › iCloud › Manage Storage** (on a Mac, **System Settings ›
   [your name] › iCloud › Manage**), choose Practice Tracker and delete its data. Also delete
-  the "Practice Tracker" folder in iCloud Drive.
+  the "Music Practice Tracker" folder in iCloud Drive.
 
 ## Children
 
@@ -73,5 +78,6 @@ updated" date.
 
 ## Contact
 
-Questions about this policy or the app: open an issue at
-<https://github.com/bcm56/practice-tracker/issues> (a free GitHub account is needed).
+Questions about this policy or the app: email <brad.maiani@icloud.com>, or open an issue
+at <https://github.com/bcm56/practice-tracker/issues> (a free GitHub account is needed).
+Help with the app itself: [Support](support.html).
