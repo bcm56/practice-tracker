@@ -12,6 +12,9 @@ musicians on iPhone, iPad and Mac.
 The Quick Start and the User Manual are built in: the **?** on Get Started,
 **Settings › Help**, or the **Help** menu on the Mac. The Quick Start is in ten languages.
 
+What the app does for VoiceOver, Voice Control, larger text, keyboard, hearing, vision
+and motion settings is on the [Accessibility](accessibility.html) page.
+
 ## Common questions
 
 - **My other device doesn't show my practice.** Both devices need the same Apple Account
